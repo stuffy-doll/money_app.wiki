@@ -6,5 +6,5 @@
 
 ## Transaction
 
-- `/`: GET the current User's transaction history
+- `/transactions`: GET the current User's transaction history
 - `/transactions/new`: POSTS a new transaction
